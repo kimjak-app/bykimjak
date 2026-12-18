@@ -3,6 +3,7 @@
   // url: root-relative (from site root, no leading slash).
   // In think/index.html, prefix with '../' when using as href.
   window.ALL_POSTS = [
+{"url": "posts/think/ai-chat-016.html", "catKey": "ai-coach", "cat": "AI 코치들과의 수다", "title": "작년 그때는 이것마저 없었거든", "sub": "《아크니멀스》로 밤을 불태우고, 채코치와 돌아본 지난 1년", "date": "2026-12-18", "dl": "2026 · 12 · 18"},
 {"url": "make/eastwar-devlog-056.html", "catKey": "eastwar", "cat": "EASTWAR 개발일지", "title": "월드맵 위에 살아나는 도시들", "sub": "한·중·일 건물과 성 발전 HUD, 낮밤 턴 버튼을 만들다", "date": "2026-11-07", "dl": "2026 · 11 · 07"},
 {"url": "posts/think/ai-chat-015.html", "catKey": "ai-coach", "cat": "AI 코치들과의 수다", "title": "깨지러 가는 게 아니라, 더 강해지러 가는 거야", "sub": "모두의 창업 2라운드 사업계획서 초안을 마치고 채코치와 나눈 이야기", "date": "2026-11-05", "dl": "2026 · 11 · 05"},
 {"url": "make/quorum-devlog-004.html", "catKey": "quorum", "cat": "QUORUM 제작일지", "title": "내가 원하던 모습을 거의 갖춘 쿼럼", "sub": "이젠 AI 4명을 넘어 6명까지 품다", "date": "2026-11-05", "dl": "2026 · 11 · 05"},
